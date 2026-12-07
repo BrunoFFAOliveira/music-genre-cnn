@@ -1,0 +1,30 @@
+
+# Original dataset - do not upload
+Data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model files and checkpoints
+*.h5
+*.keras
+*.ckpt
+*.weights.h5
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
