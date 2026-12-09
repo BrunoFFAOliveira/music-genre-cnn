@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "1.0.0",
+  "preprocessing_config": {
+    "random_seed": 42,
+    "sample_rate": 22050,
+    "mono": true,
+    "recording_duration": 30.0,
+    "recording_duration_handling": "trim_or_zero_pad",
+    "waveform_normalization": null,
+    "resample_type": "soxr_hq",
+    "segment_duration": 3.0,
+    "segment_overlap": 0.0,
+    "n_fft": 2048,
+    "win_length": 2048,
+    "hop_length": 512,
+    "window": "hann",
+    "center": true,
+    "pad_mode": "constant",
+    "n_mels": 128,
+    "fmin": 0.0,
+    "fmax": 11025.0,
+    "htk": false,
+    "mel_norm": "slaney",
+    "power": 2.0,
+    "db_reference": 1.0,
+    "amin": 1e-10,
+    "top_db": 80.0,
+    "feature_normalization": "global_zscore",
+    "normalization_epsilon": 1e-08,
+    "normalization_fit_scope": "training_only",
+    "store_before_zscore": true,
+    "spectrogram_resize": null,
+    "dtype": "float32",
+    "input_channels": 1,
+    "data_augmentation": false,
+    "expected_num_classes": 10
+  },
+  "derived_config": {
+    "recording_samples": 661500,
+    "segment_samples": 66150,
+    "segment_step_samples": 66150,
+    "segments_per_recording": 10,
+    "n_frequency_bins": 1025,
+    "n_frames": 130,
+    "spectrogram_shape": [
+      128,
+      130
+    ],
+    "input_shape": [
+      128,
+      130,
+      1
+    ],
+    "nyquist_frequency": 11025.0,
+    "window_duration_ms": 92.87981859410431,
+    "hop_duration_ms": 23.219954648526077,
+    "frequency_bin_spacing": 10.7666015625,
+    "stft_overlap": 0.75
+  },
+  "normalization_config": {
+    "method": "global_zscore",
+    "fit_scope": "training_only",
+    "statistics_dtype": "float64",
+    "output_dtype": "float32",
+    "variance_ddof": 0,
+    "epsilon": 1e-08,
+    "batch_size": 64,
+    "minimum_standard_deviation": 1e-08,
+    "preserve_original_features": true,
+    "fit_protocol_parameters_during_preprocessing": false,
+    "store_normalized_dataset": false
+  },
+  "curation_config": {
+    "remove_same_genre_exact_duplicates": true,
+    "remove_high_confidence_duplicates": true,
+    "exclude_conflicting_redundant_components": true,
+    "group_uncertain_matches": true,
+    "group_additional_precautionary_matches": true,
+    "representative_selection": [
+      "minimum_absolute_duration_difference",
+      "lexicographical_recording_id"
+    ],
+    "holdout_candidate_n_splits": [
+      6,
+      7
+    ],
+    "holdout_candidate_seeds": 10,
+    "holdout_size_error_weight": 1.0,
+    "holdout_class_error_weight": 1.0,
+    "random_seed": 42
+  },
+  "software_versions": {
+    "Python": "3.11.18",
+    "NumPy": "1.24.3",
+    "Pandas": "2.3.3",
+    "Librosa": "0.10.2.post1",
+    "SoundFile": "0.12.1",
+    "Matplotlib": "3.10.9",
+    "Seaborn": "0.13.2",
+    "Scikit-learn": "1.9.1",
+    "Tqdm": "4.70.1"
+  }
+}

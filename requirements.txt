@@ -1,0 +1,23 @@
+# Python 3.11 recommended (developed with Python 3.11.18).
+# Direct project dependencies, pinned to reported working environment versions.
+# A fresh installation of this complete dependency set has not yet been verified.
+
+tensorflow==2.15.1
+keras==2.15.0
+numpy==1.24.3
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.9.1
+librosa==0.10.2.post1
+soundfile==0.12.1
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.70.1
+psutil==7.2.2
+threadpoolctl==3.8.0
+
+# Notebook execution and interactive analysis
+# (not required for the CLI pipeline).
+jupyter==1.1.1
+ipython==8.23.0
+ipykernel==7.2.0

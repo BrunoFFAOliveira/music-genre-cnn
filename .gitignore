@@ -28,3 +28,15 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Intermediate training experiments and local diagnostics
+artifacts/models/
+artifacts/benchmark/
+artifacts/checkpoints/
+artifacts/reproduced_model/
+results/training/
+
+# Published inference model bundle
+!artifacts/
+!artifacts/final_model/
+!artifacts/final_model/best_model.keras

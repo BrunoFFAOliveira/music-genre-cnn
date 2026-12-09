@@ -1,0 +1,19 @@
+{
+  "method": "global_zscore",
+  "mean": -12.950847520255888,
+  "variance": 277.5476003410612,
+  "std": 16.65975991246756,
+  "epsilon": 1e-08,
+  "denominator": 16.65975992246756,
+  "n_features": 8240,
+  "n_values": 137113600,
+  "ddof": 0,
+  "statistics_dtype": "float64",
+  "output_dtype": "float32",
+  "fit_seconds": 1.3360794999989594,
+  "fit_partition": "development",
+  "partition_column": "protocol_b_partition",
+  "n_recordings": 824,
+  "n_acoustic_groups": 819,
+  "training_indices_sha256": "0bcb597b82e8f0b41453ed74adbe90a4d8bcb23b0651775df1cacf645d15ab53"
+}

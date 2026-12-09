@@ -1,0 +1,163 @@
+{
+  "protocol": "B",
+  "models": [
+    "baseline",
+    "compact"
+  ],
+  "batch_sizes": {
+    "baseline": 32,
+    "compact": 32
+  },
+  "max_epochs": 50,
+  "model_configs": {
+    "baseline": {
+      "name": "Lightweight CNN",
+      "filters": [
+        16,
+        32,
+        64
+      ],
+      "convolutions_per_block": 1,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "pool_size": [
+        2,
+        2
+      ],
+      "padding": "same",
+      "activation": "relu",
+      "batch_normalization": true,
+      "block_dropout_rates": [
+        0.1,
+        0.15,
+        0.2
+      ],
+      "global_average_pooling": true,
+      "dense_units": 64,
+      "classifier_dropout": 0.3
+    },
+    "compact": {
+      "name": "Compact CNN",
+      "filters": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "convolutions_per_block": 2,
+      "kernel_size": [
+        3,
+        3
+      ],
+      "pool_size": [
+        2,
+        2
+      ],
+      "padding": "same",
+      "activation": "relu",
+      "batch_normalization": true,
+      "block_dropout_rates": [
+        0.15,
+        0.2,
+        0.25,
+        0.3
+      ],
+      "global_average_pooling": true,
+      "dense_units": 128,
+      "classifier_dropout": 0.4
+    }
+  },
+  "training_config": {
+    "random_seed": 42,
+    "input_shape": [
+      128,
+      130,
+      1
+    ],
+    "num_classes": 10,
+    "feature_dtype": "float32",
+    "target_dtype": "int32",
+    "candidate_models": [
+      "baseline",
+      "compact"
+    ],
+    "selected_models": [
+      "baseline",
+      "compact"
+    ],
+    "selected_protocol": "B",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "adam_beta_1": 0.9,
+    "adam_beta_2": 0.999,
+    "adam_epsilon": 1e-07,
+    "loss": "SparseCategoricalCrossentropy",
+    "from_logits": false,
+    "output_activation": "softmax",
+    "max_epochs": 50,
+    "batch_size": null,
+    "shuffle_training": true,
+    "early_stopping_patience": 10,
+    "early_stopping_min_delta": 0.0001,
+    "restore_best_weights": false,
+    "reduce_lr_patience": 4,
+    "reduce_lr_factor": 0.5,
+    "minimum_learning_rate": 1e-06,
+    "checkpoint_monitor": "val_loss",
+    "checkpoint_mode": "min",
+    "selection_metric": "recording_macro_f1",
+    "class_weighting": null,
+    "data_augmentation": false,
+    "mixed_precision": false,
+    "strict_determinism": false,
+    "batch_sizes": {
+      "baseline": 32,
+      "compact": 32
+    }
+  },
+  "metrics_config": {
+    "training_metrics": [
+      "loss",
+      "accuracy"
+    ],
+    "development_metrics": [
+      "loss",
+      "accuracy",
+      "macro_precision",
+      "macro_recall",
+      "macro_f1",
+      "macro_specificity",
+      "macro_roc_auc_ovr"
+    ],
+    "final_evaluation_metrics": [
+      "accuracy",
+      "macro_precision",
+      "macro_recall",
+      "macro_f1",
+      "macro_specificity",
+      "macro_roc_auc_ovr",
+      "confusion_matrix"
+    ],
+    "evaluation_levels": [
+      "segment",
+      "recording"
+    ],
+    "recording_aggregation": "mean_class_probabilities",
+    "zero_division": 0,
+    "roc_auc_average": "macro",
+    "roc_auc_multiclass": "ovr"
+  },
+  "selection_metric": "mean_recording_macro_f1",
+  "checkpoint_monitor": "val_loss",
+  "independent_test_used_for_development": false,
+  "planning": {
+    "basis": "Previous measured CPU benchmark; 25% margin and 600 seconds overhead; no predictive performance used",
+    "estimated_cv_hours": 7.211018777777778,
+    "estimated_final_hours": 1.205934638888889,
+    "estimated_total_hours": 8.583620083333333,
+    "recommended_final_reserve_minutes": 90.0,
+    "runtime_is_estimate": true
+  }
+}

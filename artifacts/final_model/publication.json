@@ -1,0 +1,24 @@
+{
+  "source_experiment": "protocol_B_20261209T042944_916508Z",
+  "architecture": "compact",
+  "evaluation_summary_sha256": "6d01fdcc672d32314bdf8c64eebae56c0eda130339803b7940a76f4e2ba2870e",
+  "evaluated_model_sha256": "82d577876475b6ef6092eae90cec57369fb825a2e7051fa86a23907be3ffa841",
+  "test_recordings": 139,
+  "test_segments": 1390,
+  "test_metrics": {
+    "segment_loss": 0.9511756300926208,
+    "segment_accuracy": 0.7697841726618705,
+    "segment_macro_precision": 0.804343546392807,
+    "segment_macro_recall": 0.7685641025641025,
+    "segment_macro_f1": 0.7678005372868257,
+    "segment_macro_specificity": 0.974365932484246,
+    "segment_macro_roc_auc_ovr": 0.9737326793660717,
+    "recording_loss": 0.5381390452384949,
+    "recording_accuracy": 0.8201438848920863,
+    "recording_macro_precision": 0.8711517347386912,
+    "recording_macro_recall": 0.8188095238095239,
+    "recording_macro_f1": 0.821613198967318,
+    "recording_macro_specificity": 0.9799609855219711,
+    "recording_macro_roc_auc_ovr": 0.9884977055287443
+  }
+}

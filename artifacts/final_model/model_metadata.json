@@ -1,0 +1,30 @@
+{
+  "status": "trained",
+  "architecture": "compact",
+  "protocol": "B",
+  "input_shape": [
+    128,
+    130,
+    1
+  ],
+  "num_classes": 10,
+  "parameters": 312474,
+  "training_segments": 8240,
+  "training_recordings": 824,
+  "planned_epochs": 21,
+  "completed_epochs": 21,
+  "training_seconds": 1294.2455714000007,
+  "independent_test_evaluated": false,
+  "attempt": "attempt_20261209T100534_671639Z",
+  "serialization_max_absolute_difference": 0.0,
+  "fingerprints": {
+    "best_model.keras": "82d577876475b6ef6092eae90cec57369fb825a2e7051fa86a23907be3ffa841",
+    "normalization_params.json": "b49d4ad01cc20eab33d44ccff6403f3e459b877679e101887478ab6c8388a7fe",
+    "preprocessing_config.json": "8d422c49a2875280d0254f39609df9ea40e1de411e8b0f6134bf3a5261afc9c8",
+    "class_mapping.json": "aa9d94b3047413d81d978c68920571989353400b31dcd507aa84e3380dc29b42",
+    "training_config.json": "3b926c223d2c59fc23995b48cf935f62e78e3cc6ed918a93d447abe1f23ca6cb",
+    "model_selection.json": "a960c42da1f591d05a41d736bfe27071293828236ed2ae8d19490cfe474194ec",
+    "training_history.csv": "8945ca89b642a42b312cd6c9eb8514ff1b69783da24aa00e6671902e3c615cfb",
+    "learning_curves.png": "6de32b7c07bb94a133603076fb0bd90b26c04446b648cd840ecc2e51bd8fc85b"
+  }
+}
